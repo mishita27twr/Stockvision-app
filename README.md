@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # 📈 StockVision — AI-Powered Indian Stock Market Intelligence
 
 A full-stack stock market prediction web app built with **Next.js**, featuring real-time data, technical analysis, and AI-powered buy/sell/hold recommendations.
@@ -163,3 +164,6 @@ This app is for **educational purposes only**. The predictions are based on simp
 - [ ] Candlestick chart view
 - [ ] Export data as CSV
 - [ ] Compare multiple stocks
+=======
+# Stockvision-app
+>>>>>>> 2c6d7060ca05c36fa44d694c6249d280d19ab302
